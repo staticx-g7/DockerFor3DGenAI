@@ -1,0 +1,94 @@
+# ==============================================================================
+# Dockerfile.remesher
+# Instant Meshes remesher with GLB support via Assimp conversion
+# ==============================================================================
+
+FROM ubuntu:22.04
+ENV DEBIAN_FRONTEND=noninteractive
+
+# 1. Install dependencies
+RUN apt-get update && apt-get install -y \
+    wget \
+    unzip \
+    python3.10 \
+    python3-pip \
+    zenity \
+    assimp-utils \
+    libgl1-mesa-glx \
+    libxrandr2 \
+    libxinerama1 \
+    libxcursor1 \
+    libxi6 \
+    libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# 2. Download Instant Meshes binary and datasets
+WORKDIR /opt
+RUN wget -O instant-meshes-linux.zip \
+    https://instant-meshes.s3.eu-central-1.amazonaws.com/instant-meshes-linux.zip && \
+    wget -O instant-meshes-datasets.zip \
+    https://instant-meshes.s3.eu-central-1.amazonaws.com/instant-meshes-datasets.zip && \
+    unzip instant-meshes-linux.zip && \
+    unzip instant-meshes-datasets.zip && \
+    chmod +x "Instant Meshes" && \
+    mv "Instant Meshes" InstantMeshes && \
+    rm instant-meshes-linux.zip instant-meshes-datasets.zip
+
+# 3. Create the remeshing entrypoint script
+RUN cat > /usr/local/bin/remesh.sh << 'EOF'
+#!/bin/bash
+
+# Ensure at least two args
+if [ "$#" -lt 2 ]; then
+  echo "Usage: remesh.sh <input> <output> [vertices|auto]"
+  exit 1
+fi
+
+# Extract args
+INPUT="$1"
+OUTPUT="$2"
+MODE="${3:-10000}"
+
+# Debug
+echo "INPUT  = $INPUT"
+echo "OUTPUT = $OUTPUT"
+echo "MODE   = $MODE"
+
+# Convert GLB→OBJ if needed
+EXT="${INPUT##*.}"
+TMPDIR=$(mktemp -d)
+if [ "$EXT" = "glb" ]; then
+  OBJ_IN="$TMPDIR/$(basename "${INPUT%.*}").obj"
+  echo "Converting GLB to OBJ: $INPUT → $OBJ_IN"
+  assimp export "$INPUT" "$OBJ_IN" || { echo "Assimp conversion failed"; exit 1; }
+else
+  OBJ_IN="$INPUT"
+fi
+
+# Auto-detect vertex count
+if [ "$MODE" = "auto" ]; then
+  ORIGINAL=$(grep -c '^v ' "$OBJ_IN")
+  VERTICES=$(( ORIGINAL / 2 ))
+  echo "Auto mode: original vertices=$ORIGINAL → target=$VERTICES"
+else
+  VERTICES="$MODE"
+fi
+
+# Remesh
+echo "Running Instant Meshes:"
+echo "  input:    $OBJ_IN"
+echo "  output:   $OUTPUT"
+echo "  vertices: $VERTICES"
+"/opt/InstantMeshes" "$OBJ_IN" -o "$OUTPUT" -v "$VERTICES" -d -c 6 -S 2 --boundaries
+EXITCODE=$?
+
+# Cleanup
+rm -rf "$TMPDIR"
+exit $EXITCODE
+EOF
+
+RUN chmod +x /usr/local/bin/remesh.sh
+
+# 4. Set working directory and entrypoint
+WORKDIR /workspace
+ENTRYPOINT ["remesh.sh"]
