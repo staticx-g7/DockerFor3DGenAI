@@ -1,0 +1,270 @@
+{
+  "main": {
+    "id": "4bdf3df8c15fbc91",
+    "type": "split",
+    "children": [
+      {
+        "id": "c9377ab431cdee14",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24e46d80598116a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3D Gen AI/b) Processing data.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "b) Processing data"
+            }
+          },
+          {
+            "id": "f03affa6ed1a812e",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.14"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.9.14"
+            }
+          },
+          {
+            "id": "da24764db799b49b",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Canvas.canvas",
+                "viewState": {
+                  "x": -1542.8903257788684,
+                  "y": -588.5365853658539,
+                  "zoom": -1.423807708906576
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Canvas"
+            }
+          },
+          {
+            "id": "ba904e72cc4fcf5c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Remesher/Remesher Pipeline.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Remesher Pipeline"
+            }
+          },
+          {
+            "id": "d6ffc09267811b1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3D Gen AI/Data Processors/Diffusion Model (Current State-of-the-Art).md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Diffusion Model (Current State-of-the-Art)"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "e1ef662cc73629a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "365aa368e820e1de",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Canvas.canvas",
+                "viewState": {
+                  "x": -80.46857083232157,
+                  "y": -1020.3664332030589,
+                  "zoom": -1.6666666666666665
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Canvas"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ffde57ba7055596c",
+    "type": "split",
+    "children": [
+      {
+        "id": "18a1ec46aa842142",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c8aa136a1e0cd892",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7a3fd75654258c54",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3c4fa7a99d3a32d8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "b1df4787d3253247",
+    "type": "split",
+    "children": [
+      {
+        "id": "93f012557e38d04c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9f19f0acc54c3ef",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "3D Gen AI/b) Processing data.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for b) Processing data"
+            }
+          },
+          {
+            "id": "451aac490091a321",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "3D Gen AI/b) Processing data.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from b) Processing data"
+            }
+          },
+          {
+            "id": "348f32bec646c424",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "054451f68019c68e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "3D Gen AI/b) Processing data.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of b) Processing data"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c8aa136a1e0cd892",
+  "lastOpenFiles": [
+    "Canvas.canvas",
+    "Remesher/Remesher Pipeline.md",
+    "Remesher",
+    "TRELLIS.md",
+    "TRELLIS",
+    "3D Gen AI/b) Processing data.md",
+    "3D Gen AI/Data Processors/Diffusion Model (Current State-of-the-Art).md",
+    "3D Gen AI/Data Processors/Generative Adversarial Network (GAN).md",
+    "3D Gen AI/Data Processors/Variational Autoencoder (VAE).md",
+    "3D Gen AI/Data Processors",
+    "Welcome.md",
+    "3D Gen AI/a) ObjectverseXL.md",
+    "3D Gen AI/1. 3D Gen AI.md",
+    "3D Gen AI"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"653361a3db3c6ea7","type":"file","file":"3D Gen AI/1. 3D Gen AI.md","x":-320,"y":-760,"width":723,"height":400,"color":"4"},
+		{"id":"b5ad1a8b23b7d6f4","type":"file","file":"3D Gen AI/a) ObjectverseXL.md","x":3,"y":-1280,"width":400,"height":400},
+		{"id":"bb01c65ff42ea6d9","type":"file","file":"3D Gen AI/b) Processing data.md","x":3,"y":-1760,"width":400,"height":400},
+		{"id":"367b38e230911b8b","type":"file","file":"3D Gen AI/Data Processors/Generative Adversarial Network (GAN).md","x":600,"y":-1480,"width":400,"height":400},
+		{"id":"412b6acae2c0a2f7","type":"file","file":"3D Gen AI/Data Processors/Variational Autoencoder (VAE).md","x":600,"y":-2040,"width":400,"height":400},
+		{"id":"9b09c18895449449","type":"file","file":"Welcome.md","x":3,"y":-240,"width":400,"height":400},
+		{"id":"c629ae20d50da913","type":"file","file":"3D Gen AI/Data Processors/Diffusion Model (Current State-of-the-Art).md","x":600,"y":-960,"width":400,"height":400},
+		{"id":"61179eb7e0af0ea9","type":"file","file":"TRELLIS.md","x":-1120,"y":-760,"width":400,"height":400},
+		{"id":"91197b161107df45","x":-640,"y":-590,"width":250,"height":60,"type":"text","text":"3D Generation models"},
+		{"id":"ebf110969112d698","type":"text","text":"Remeshing Pipeline","x":-1480,"y":-590,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"f0c1acb8f196fd3d","fromNode":"653361a3db3c6ea7","fromSide":"top","toNode":"b5ad1a8b23b7d6f4","toSide":"bottom"},
+		{"id":"5873d5f0079bdd2d","fromNode":"b5ad1a8b23b7d6f4","fromSide":"top","toNode":"bb01c65ff42ea6d9","toSide":"bottom"},
+		{"id":"53799ca959f4bba2","fromNode":"9b09c18895449449","fromSide":"top","toNode":"653361a3db3c6ea7","toSide":"bottom"},
+		{"id":"784e93e065326292","fromNode":"bb01c65ff42ea6d9","fromSide":"right","toNode":"412b6acae2c0a2f7","toSide":"left"},
+		{"id":"61ec1ef5cd61037e","fromNode":"bb01c65ff42ea6d9","fromSide":"right","toNode":"367b38e230911b8b","toSide":"left"},
+		{"id":"b7cc8fd9567a426a","fromNode":"bb01c65ff42ea6d9","fromSide":"right","toNode":"c629ae20d50da913","toSide":"left"},
+		{"id":"68210678821ed7d7","fromNode":"653361a3db3c6ea7","fromSide":"left","toNode":"91197b161107df45","toSide":"right"},
+		{"id":"64632faebf0544d1","fromNode":"91197b161107df45","fromSide":"left","toNode":"61179eb7e0af0ea9","toSide":"right"},
+		{"id":"3cf315f5d3ad70ef","fromNode":"61179eb7e0af0ea9","fromSide":"left","toNode":"ebf110969112d698","toSide":"right"}
+	]
+}
